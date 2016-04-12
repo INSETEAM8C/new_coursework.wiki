@@ -1,6 +1,6 @@
 # Logical Design Assets:
 
-## Method Alignment Chart
+## Method Alignment Chart (novel)
 https://docs.google.com/a/myport.ac.uk/spreadsheets/d/1MDjRdASDwLC3A9wzFxc25KXNQ8kWKxenlfwCNEHMI08/edit?usp=sharing
 
 ### Logical Design Documents
