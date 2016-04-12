@@ -12,6 +12,6 @@ https://drive.google.com/a/myport.ac.uk/folderview?id=0B3G3x-6BgoKQSlJ1SUpGS2ZGR
 # Aesthetic Design Assets:
 
 ### Link to VB file to download
-<<link>>
+https://drive.google.com/a/myport.ac.uk/folderview?id=0BzxuwtNHUE6wbEZtbnlwZVRvN1E&usp=sharing
 
 All of these assets have been used to provide a detailed design, and to speed creation stages along. This has not been updated, despite the need for some obvious revisions being necessary.
