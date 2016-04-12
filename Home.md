@@ -5,6 +5,8 @@ Welcome to the 8C Charts Wiki.
 Features still in development:
 - Creation of the PERT chart.
 - The ability to save the charts as a JPEG image.
+- Validation checks on the file syntax, so that the program does not crash when met with a random text file.
+- Correction of the GANTT chart 'bug' (in the middle of fixing)
 
 Version 2.1 - most bugs fixed, still need for further validation and design considerations still need to be made.
 
